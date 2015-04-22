@@ -1,4 +1,5 @@
- ![stock tips](https://scontent-cdg.xx.fbcdn.net/hphotos-xfa1/v/t1.0-9/s600x600/10931400_843481985713796_8248356061865283884_n.jpg?oh=213a3c18132d91a87c12accf6b299816&oe=559D1245)Stock Market is one of the very best platforms where investors have more expectation about our investment to get double before gain in, where your exact choice or accurate advice can make you or ruin you within seconds. We all know that about stock market is very volatile & actually risky but with the help of accurate advice from an advisory you can cause this way very simple & help reduce the risk.
+ ![stock tips](https://scontent-cdg.xx.fbcdn.net/hphotos-xfa1/v/t1.0-9/s600x600/10931400_843481985713796_8248356061865283884_n.jpg?oh=213a3c18132d91a87c12accf6b299816&oe=559D1245)
+          Stock Market is one of the very best platforms where investors have more expectation about our investment to get double before gain in, where your exact choice or accurate advice can make you or ruin you within seconds. We all know that about stock market is very volatile & actually risky but with the help of accurate advice from an advisory you can cause this way very simple & help reduce the risk.
 
 **What is STOCK MARKET actually about?**
 
